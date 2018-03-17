@@ -1,4 +1,4 @@
-[[/Images/smartEDI_Wiki-Logo.jpg|ALT TEXT]]
+[[/Images/SmartEDI-Logo.jpg|ALT TEXT]]
   * [Home](https://github.com/CloudGenSys/smartEDI_Wiki/wiki/Home)
   * [First Time Setup](https://github.com/CloudGenSys/smartEDI_Wiki/wiki/First-Time-Setup)
   * [User Interface Menu Setup](https://github.com/CloudGenSys/smartEDI_Wiki/wiki/User-Interface-Menu-Setup)
